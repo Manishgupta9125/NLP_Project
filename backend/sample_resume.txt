@@ -1,0 +1,45 @@
+RESUME - Software Engineer
+
+Name: John Doe
+Email: john.doe@example.com
+Phone: (555) 123-4567
+
+SUMMARY
+Experienced software engineer with 5+ years of expertise in full-stack web development.
+Proficient in JavaScript, Python, and modern frameworks including React, Node.js, and Django.
+Strong problem-solving skills and passion for building scalable applications.
+
+TECHNICAL SKILLS
+- Languages: JavaScript, Python, TypeScript, Java, SQL
+- Frontend: React, Vue.js, HTML5, CSS3, TailwindCSS
+- Backend: Node.js, Express, Django, FastAPI
+- Databases: PostgreSQL, MongoDB, Redis, MySQL
+- DevOps: Docker, Kubernetes, AWS, CI/CD, Git
+- Other: REST APIs, GraphQL, Microservices, Agile/Scrum
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | Tech Innovations Inc. | 2021 - Present
+- Led development of a microservices-based e-commerce platform using React and Node.js
+- Implemented CI/CD pipelines reducing deployment time by 60%
+- Mentored junior developers and conducted code reviews
+- Technologies: JavaScript, React, Node.js, PostgreSQL, Docker, AWS
+
+Software Developer | Digital Solutions LLC | 2019 - 2021
+- Built RESTful APIs using Python Django and FastAPI
+- Developed responsive web applications with React and TypeScript
+- Optimized database queries improving performance by 40%
+- Technologies: Python, Django, React, PostgreSQL, Redis
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University | 2015 - 2019
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- MongoDB Certified Developer
+
+PROJECTS
+- Open-source contributor to popular JavaScript libraries
+- Built a real-time chat application using WebSockets and React
+- Developed a machine learning model for sentiment analysis using Python

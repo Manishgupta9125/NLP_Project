@@ -1,0 +1,22 @@
+app:
+  host: 127.0.0.1
+  port: 8000
+  reload: true
+  log_level: info
+
+embeddings:
+  model_name: sentence-transformers/all-MiniLM-L6-v2
+
+documents:
+  storage_path: ./storage/documents
+
+vector_store:
+  index_path: ./storage/faiss
+
+cache:
+  backend: in_memory
+  ttl_seconds: 600
+
+metrics:
+  enabled: true
+
